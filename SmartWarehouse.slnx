@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SmartWarehouse.API/SmartWarehouse.API.csproj" />
+  <Project Path="SmartWarehouse.UnitTests/SmartWarehouse.UnitTests.csproj" />
+</Solution>

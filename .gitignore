@@ -1,0 +1,31 @@
+## Ignore Visual Studio Code IDE Files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+## Ignore Rider IDE Files
+.idea/
+
+## Ignore Visual Studio Files
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Ignore OS Generated Files
+.DS_Store
+Thumbs.db
+
+## Ignore Environment and Secrets Configuration
+appsettings.Development.json
+*.secrets.json
+.env
+
+## Ignore User Specific Tools Data
+.ionide/
